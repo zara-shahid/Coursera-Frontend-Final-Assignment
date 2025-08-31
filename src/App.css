@@ -1,0 +1,30 @@
+/* Little Lemon Restaurant Styles */
+
+/* Global app container */
+.App {
+  min-height: 100vh;
+}
+
+/* Custom CSS variables for consistent theming */
+:root {
+  --primary-yellow: #FFDF20;
+  --primary-green: #034F3B;
+  --primary-dark: #09090B;
+  --light-gray: #d1d1d1;
+}
+
+/* Global overrides */
+* {
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove any unwanted margins from sections */
+section {
+  margin: 0;
+  padding: 0;
+}
